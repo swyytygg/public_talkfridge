@@ -1,0 +1,47 @@
+<!-- TalkFridge_POLICY -->
+<p class="policy-effective">Effective Date: December 19, 2026</p>
+
+<section>
+  <h3>1. Data Minimization &amp; Zero-Retention Phone Policy</h3>
+  <p>TalkFridge is designed with privacy-by-default principles and collects only the minimum data required to operate shared fridges and anti-fraud rewards.</p>
+  <div class="policy-box">
+    <strong>🔒 Zero-Retention Phone Security Policy</strong><br />
+    TalkFridge <strong>never stores raw mobile phone numbers (0 bytes)</strong> in any server database or server log.<br />
+    • Only an irreversible one-way cryptographic hash (<code>HMAC-SHA256</code>) and a masked display hint (e.g., <code>010-****-1234</code>) are stored to prevent duplicate abuse and enforce the 90-day number-change cooldown.<br />
+    • Your phone number stays exclusively in your own device's local storage, is transmitted over encrypted HTTPS solely at the moment of MMS voucher dispatch, and is discarded from server memory immediately after dispatch.
+  </div>
+</section>
+
+<section>
+  <h3>2. Information We Process</h3>
+  <ul>
+    <li><strong>Anonymous Use:</strong> Random anonymous UUID, fridge inventory, shopping list, group chat messages, language/theme preferences.</li>
+    <li><strong>Social Login (Kakao / Google):</strong> OAuth provider user ID, email address or basic profile nickname.</li>
+    <li><strong>Rewards &amp; Voucher Redemption:</strong> Point/ticket ledger history, one-way phone hash (no raw phone number), voucher dispatch status, and mobile advertising ID (ADID/IDFA for offerwall fraud prevention).</li>
+  </ul>
+</section>
+
+<section>
+  <h3>3. Purpose of Processing</h3>
+  <ol>
+    <li>Real-time synchronization of shared fridge inventory, shopping lists, and group chat.</li>
+    <li>Cross-device account backup and anonymous-to-social data merging.</li>
+    <li>Prevention of duplicate/fraudulent reward claims and accurate mobile voucher delivery.</li>
+    <li>Customer support and runtime stability monitoring.</li>
+  </ol>
+</section>
+
+<section>
+  <h3>4. Service Providers &amp; Third-Party Processors</h3>
+  <ul>
+    <li><strong>Supabase Inc.:</strong> Cloud database and authentication infrastructure protected by Row-Level Security (RLS).</li>
+    <li><strong>Solapi:</strong> One-time SMS OTP verification relay (raw number not retained on our servers).</li>
+    <li><strong>KT Alpha (Giftishow Biz):</strong> Mobile gift voucher MMS fulfillment (Korea region).</li>
+    <li><strong>Ad &amp; Offerwall Partners (Google AdMob, Torox, ayeT, Adison, etc.):</strong> Ad delivery and mission reward verification.</li>
+  </ul>
+</section>
+
+<section>
+  <h3>5. Data Retention &amp; Your Right to Deletion</h3>
+  <p>You may delete your account and associated data at any time via the in-app Reset/Logout controls or by submitting a deletion request through the in-app <strong>[Support / Inquiry]</strong> menu. De-identified transaction ledger records required for legal or anti-fraud compliance are purged immediately upon expiration of the statutory period.</p>
+</section>
